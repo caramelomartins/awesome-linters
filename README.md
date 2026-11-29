@@ -174,6 +174,9 @@ this topic will be welcome as well as links related to actual linters.
 - [Dockerlint](https://github.com/RedCoolBeans/dockerlint) Linting tool for
   Dockerfiles based on recommendations from Dockerfile Reference and Best
   practices for writing Dockerfiles as of Docker 1.6.
+- [droast](https://github.com/immanuwell/dockerfile-roast) - Dockerfile linter
+  written in Rust with 80+ rules, opinionated diagnostics, and a span-aware
+  parser for heredocs and BuildKit syntax.
 - [hadolint](https://github.com/hadolint/hadolint) - Linter for Dockerfiles. The
   linter is parsing the Dockerfile into an AST and performs rules on top of the
   AST. It is standing on the shoulders of ShellCheck to lint the Bash code
