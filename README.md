@@ -154,6 +154,9 @@ this topic will be welcome as well as links related to actual linters.
 
 - [csvlint.rb](https://github.com/Data-Liberation-Front/csvlint.rb) - The gem
   behind http://csvlint.io.
+- [Redirect Ledger](https://github.com/vova12345678910/redirect-ledger-shopify-csv-preflight) -
+  Check Shopify redirect CSV files for conflicting destinations and self-loops
+  before import.
 
 ### Dart
 
