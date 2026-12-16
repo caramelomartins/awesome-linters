@@ -42,6 +42,7 @@ this topic will be welcome as well as links related to actual linters.
   - [Haskell](#haskell)
   - [Haxe](#haxe)
   - [HTML](#html)
+  - [iCalendar](#icalendar)
   - [Java](#java)
   - [JavaScript](#javascript)
   - [Kotlin](#kotlin)
@@ -265,6 +266,11 @@ this topic will be welcome as well as links related to actual linters.
   htmllint. It is extendable via plugins.
 - [Nu Html Checker](https://github.com/validator/validator/) - An offline
   version of W3C's official validator for HTML, CSS, and SVG. Written in Java.
+
+### iCalendar
+
+- [icslint](https://github.com/RakTikoo/icslint) - Linter for iCalendar
+  (.ics) files against RFC 5545. Written in Python.
 
 ### Java
 
