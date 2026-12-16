@@ -258,6 +258,9 @@ this topic will be welcome as well as links related to actual linters.
   Validates either a full document or a smaller (incomplete) template.
 - [bootlint](https://github.com/twbs/bootlint) - Bootlint is a tool that checks
   for several common HTML mistakes in webpages that are using Bootstrap.
+- [calm-ux-checklist](https://github.com/gennay-tech/calm-ux-checklist) - Zero-dependency
+  Node CLI linter for cognitive accessibility, plain language, and calm UX in
+  HTML pages.
 - [jinjalint](https://github.com/motet-a/jinjalint) - A prototype linter which
   checks the indentation and the correctness of Jinja-like/HTML templates. Also
   supports Django Templates.
