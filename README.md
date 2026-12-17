@@ -323,6 +323,9 @@ this topic will be welcome as well as links related to actual linters.
 
 - [lockfile-lint](https://github.com/lirantal/lockfile-lint) - Lint an npm or
   yarn lockfile to analyze and detect security issues.
+- [npm-install-audit](https://github.com/cryptostrapon/npm-install-audit) -
+  Check a repo you did not write before install: flags install hooks, git
+  dependencies and package manager or editor config that runs code.
 - [npm-package-json-lint](https://github.com/tclindner/npm-package-json-lint) -
   Configurable linter to enforce standards in npm package.json files.
 
