@@ -378,6 +378,9 @@ this topic will be welcome as well as links related to actual linters.
   reading.
 - [flake8](https://github.com/PyCQA/flake8) - Runs PyFlakes, pycodestyle and
   other tools from only one CLI. Written in Python.
+- [grasp](https://github.com/GidiGumDrop/grasp) - Deterministic rule checker
+  written in Rust for repo-specific cross-file rules and git-diff checks (such
+  as deleted or weakened tests). Supports Python, Rust, TypeScript/JS, and Go.
 - [pycodestyle (formerly called pep8)](https://github.com/PyCQA/pycodestyle) -
   Tool to check your Python code against some of the style conventions in PEP 8.
 - [pylint](https://github.com/PyCQA/pylint) - Source code analyzer which looks
