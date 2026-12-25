@@ -205,6 +205,10 @@ this topic will be welcome as well as links related to actual linters.
 - [dotenv-linter](https://github.com/dotenv-linter/dotenv-linter) -
   ⚡️Lightning-fast linter for `.env` files. Written in Rust 🦀
 
+- [envpilot](https://github.com/mohmad-dev/envpilot) - Fast .env drift
+  detector, typed schema validator, and NEXT_PUBLIC_ secret-exposure guard
+    for Next.js, Laravel, and Node.js CI pipelines. Written in TypeScript.
+
 ### EPUB
 
 - [EPUBCheck](https://github.com/w3c/epubcheck) - a tool to validate the
