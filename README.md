@@ -146,7 +146,10 @@ this topic will be welcome as well as links related to actual linters.
   Internet Explorer 8 compatibility. Written in JavaScript.
 - [postcss-bem-linter](https://github.com/postcss/postcss-bem-linter) - Plugin
   for PostCSS to lint CSS according to _BEM-style_. Written in JavaScript.
-- [stylelint](http://stylelint.io) - CSS linter that is unopinionated, supports
+- [rtlguard](https://github.com/mohmad-dev/rtlguard) - Static RTL and
+-   bidirectional layout linter for Tailwind CSS, Next.js, and Laravel Blade.
+-   Written in TypeScript.
+  - [stylelint](http://stylelint.io) - CSS linter that is unopinionated, supports
   plugins and has a wide range of rules built-in. Written in JavaScript, it
   parses by default CSS-like syntaxes such as SCSS, Sass, Less and SugarSS.
 
