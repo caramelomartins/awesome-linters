@@ -45,6 +45,7 @@ this topic will be welcome as well as links related to actual linters.
   - [Java](#java)
   - [JavaScript](#javascript)
   - [Kotlin](#kotlin)
+  - [Lisp](#lisp)
   - [Lua](#lua)
   - [Markdown](#markdown)
   - [npm](#npm)
@@ -303,6 +304,11 @@ this topic will be welcome as well as links related to actual linters.
 
 - [ktlint](https://github.com/pinterest/ktlint) - An anti-bikeshedding Kotlin
   linter with built-in formatter
+
+### Lisp
+
+- [sift](https://github.com/jjba23/sift) - Dialect-aware formatter, rule-based
+  linter and language server for Scheme, Racket, Emacs Lisp and Common Lisp.
 
 ### Lua
 
