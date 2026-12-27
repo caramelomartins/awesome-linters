@@ -84,6 +84,9 @@ this topic will be welcome as well as links related to actual linters.
 - [MegaLinter](https://oxsecurity.github.io/megalinter) - Linters aggregator of
   49 languages, 22 formats, 21 tooling formats , copy-pastes and spell. Can
   automatically apply fixes with commit or Pull Request
+- [repo-shopfront-linter](https://github.com/t3hj/repo-shopfront-linter) -
+  Lints a repository's shopfront (README, description, topics, licence, social
+  preview and stale claims) in CI. Written in Python.
 - [Scanmycode CE (Community Edition)](https://github.com/marcinguy/scanmycode-ce) -
   Code Scanning/SAST/Static Analysis/Linting using many tools/Scanners with One
   Report.
