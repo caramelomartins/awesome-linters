@@ -318,6 +318,9 @@ this topic will be welcome as well as links related to actual linters.
   style issues. Written in ruby and is distributed as a rubygem.
 - [remark-lint](https://github.com/wooorm/remark-lint) - Written in JavaScript.
   remark-lint provides configurable Markdown style linting.
+- [skillmd-lint](https://github.com/Mine-FNL/skillmd-lint) - Lints SKILL.md
+  files against the open Agent Skills spec: 34 rules plus JSON Schema
+  validation, offline and CI-friendly.
 
 ### npm
 
